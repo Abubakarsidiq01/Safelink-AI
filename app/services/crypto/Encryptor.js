@@ -67,3 +67,4 @@ class Encryptor {
 }
 
 export default new Encryptor();
+

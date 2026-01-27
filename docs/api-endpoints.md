@@ -96,3 +96,4 @@ The mobile app uses these modules to connect to backend:
 - `app/api/sync.js` - pushDiagnostics()
 - `app/api/config.js` - API_CONFIG
 
+

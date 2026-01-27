@@ -80,3 +80,4 @@ class RescueLogger {
 
 export default new RescueLogger();
 
+

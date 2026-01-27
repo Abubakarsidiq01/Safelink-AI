@@ -135,3 +135,4 @@ class GeoBroadcast {
 }
 
 export default new GeoBroadcast();
+

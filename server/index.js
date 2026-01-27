@@ -77,3 +77,4 @@ app.listen(PORT, () => {
   console.log(`[SafeLink][Server] 🌐 Listening on port ${PORT}`);
   console.log(`[SafeLink][Server] 🌍 Environment: ${process.env.NODE_ENV || 'development'}`);
 });
+

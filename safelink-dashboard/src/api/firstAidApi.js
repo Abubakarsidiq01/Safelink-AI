@@ -13,3 +13,4 @@ export async function getFirstAidInstructions(description, includeImages = true)
   return res.data.instructions;
 }
 
+

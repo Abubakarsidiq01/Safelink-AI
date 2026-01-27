@@ -37,3 +37,4 @@ export async function updateHelpRequestStatus(id, status) {
   return updateRequestStatus(id, status);
 }
 
+

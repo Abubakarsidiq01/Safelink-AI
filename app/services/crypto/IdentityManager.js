@@ -79,3 +79,4 @@ class IdentityManager {
 }
 
 export default new IdentityManager();
+

@@ -64,3 +64,4 @@ export default function useGeoDistance(location, viewerCoords) {
   }, [location, viewerCoords])
 }
 
+

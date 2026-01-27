@@ -6,3 +6,4 @@ const SyncController = require("../controllers/SyncController");
 router.post("/diagnostics", SyncController.receiveDiagnostics);
 
 module.exports = router;
+

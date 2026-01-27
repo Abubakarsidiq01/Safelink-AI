@@ -142,3 +142,4 @@ Write-Host ""
 Write-Host "Both services are running in separate windows." -ForegroundColor Gray
 Write-Host "Dashboard should open automatically in your browser!" -ForegroundColor Green
 Write-Host ""
+

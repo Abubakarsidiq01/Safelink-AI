@@ -16,3 +16,4 @@ router.post("/", PeerController.register);
 router.delete("/:id", PeerController.remove);
 
 module.exports = router;
+

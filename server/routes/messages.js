@@ -13,3 +13,4 @@ router.get("/:id", MessageController.getById);
 router.post("/", MessageController.create);
 
 module.exports = router;
+

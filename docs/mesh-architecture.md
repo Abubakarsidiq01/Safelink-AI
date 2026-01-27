@@ -70,3 +70,4 @@ Auto-triggered and manual emergency alerts.
 - Automatic retry logic
 - Sync when connectivity restored
 
+

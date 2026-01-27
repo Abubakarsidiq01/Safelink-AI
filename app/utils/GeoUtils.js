@@ -117,3 +117,4 @@ export function getEstimatedTime(distanceKm, mode = "walking") {
   const minutes = estimateETA(distanceKm, modeMap[mode] || "walk");
   return formatETAMinutes(minutes);
 }
+

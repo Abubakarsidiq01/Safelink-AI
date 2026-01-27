@@ -33,3 +33,4 @@ export function extractTitleFromCaption(caption) {
   return caption.length > 60 ? `${caption.slice(0, 57)}…` : caption
 }
 
+

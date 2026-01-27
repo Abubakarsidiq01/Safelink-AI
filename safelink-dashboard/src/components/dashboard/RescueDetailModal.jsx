@@ -312,3 +312,4 @@ export default function RescueDetailModal({ rescue, onClose, volunteerLocation, 
   );
 }
 
+

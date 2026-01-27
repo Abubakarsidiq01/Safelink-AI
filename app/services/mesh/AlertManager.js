@@ -265,3 +265,4 @@ class AlertManager {
 }
 
 export default new AlertManager();
+

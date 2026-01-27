@@ -64,3 +64,4 @@ Write-Host ""
 Write-Host "Metro Bundler is running. Check the Metro window for status." -ForegroundColor Cyan
 Write-Host ""
 
+

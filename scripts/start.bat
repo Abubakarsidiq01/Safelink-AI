@@ -12,3 +12,4 @@ if not exist "%PS_PATH%" (
 call "%PS_PATH%" -ExecutionPolicy Bypass -File "%~dp0START_ALL_SERVICES.ps1"
 endlocal
 
+
